@@ -2,7 +2,11 @@
 
 DP Toolbox is a desktop application for comparing image classifiers with TensorFlow and Keras. Use it to train on labelled image folders, inspect learning curves and see which classes the model confuses. The repository includes an example with four labelled MRI image folders and a saved MobileNet run.
 
-## Start the application
+## Installation status
+
+The current NumPy pin requires Python 3.12 or later. Dependency resolution succeeds on Windows with Python 3.12, but the resolved Keras 3.16.0 package omits the `RegNetX004` and `ResNetRS50` exports that the application imports at startup. The existing Python 3.10/3.11 CI jobs also fail to install the pinned dependencies. The committed [MobileNet example output](Output/fig) can be explored while the compatibility issue is open.
+
+## Application entry point
 
 From a clone of this repository, create and activate a Python virtual environment with Tk support. Run these commands from the repository root in a graphical desktop session.
 
